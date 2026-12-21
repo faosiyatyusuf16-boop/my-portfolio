@@ -1,0 +1,355 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  height: auto;
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 20px 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav{
+  display: none;
+}
+
+.logo{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a094b;
+}
+
+img {
+  width: 100%;
+  display: block;
+  height: auto;
+  object-fit: cover;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+header img {
+  width: 50px;
+  height: auto;
+  border-radius: 50%;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+a:hover {
+  color: gold;
+  font-size: larger;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: #1a094b;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1a094b;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  transform: scale(1.1);
+}
+
+section {
+  padding: 80px;
+}
+
+#hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero-description h1 {
+  color: white;
+  font-weight: 700;
+  line-height: 3rem;
+}
+
+.hero-description span {
+  color: gold;
+}
+
+.hero-description p {
+  color: white;
+  font-size: 12px;
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 2rem;
+}
+
+.btns button {
+  background-color: gold;
+  padding-inline: 20px;
+  padding-block: 10px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 5px;
+  transition: 0.3s ease-in-out;
+}
+
+.btns button:hover {
+  transform: scale(1.1);
+  background-color: #1a094b;
+  border: 1px solid white;
+}
+
+.hero-image {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #ffd9000c;
+  box-shadow: 0 0 32px #ffd90063;
+}
+
+.hero-image img {
+  border-radius: 50%;
+  width: 270px;
+  height: 270px;
+}
+
+.hero-image img:hover {
+  width: 300px;
+  height: 300px;
+}
+
+#my-project {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 80px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+#my-project h2 {
+  color: white;
+  font-weight: 700;
+}
+
+#my-project span {
+  color: gold;
+}
+
+.projects {
+  display: flex;
+  gap: 20px;
+}
+
+.project {
+  width: 250px;
+  background-color: #201f1f;
+  padding: 15px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 0 8px #1f18189a;
+}
+
+.project .website-image {
+  border-radius: 3px;
+  overflow: hidden;
+  height: 150px;
+}
+
+.website-description {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: white;
+  align-items: center;
+}
+
+.website-description button {
+  padding-inline: 10px;
+  padding-block: 5px;
+  width: 120px;
+  background-color: gold;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.website-description button:hover {
+  transform: scale(1.1);
+  background-color: #1a094b;
+  border: 1px solid white;
+}
+
+#my-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  background-color: #1a094b;
+}
+
+h2 {
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 3rem;
+}
+
+h2 span {
+  color: gold;
+}
+
+#my-skills .skils {
+  display: flex;
+  gap: 25px;
+}
+
+.skill {
+  width: 270px;
+  box-shadow: 0 0 8px #504f4f;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.skill h4 {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.skill p {
+  color: gold;
+  letter-spacing: 1px;
+}
+
+#about-me {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+#about-me p {
+  color: white;
+}
+
+#about-me button {
+  flex-wrap: nowrap;
+  width: 120px;
+  padding: 10px;
+  cursor: pointer;
+  background-color: gold;
+  color: white;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+#contact-me {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 500px;
+  padding: 20px;
+}
+
+.inputs input {
+  height: 30px;
+  padding-inline: 10px;
+  outline: none;
+}
+
+.inputs button {
+  flex-wrap: nowrap;
+  width: 120px;
+  padding: 10px;
+  cursor: pointer;
+  background-color: gold;
+  color: white;
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+footer {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+footer a {
+  padding: 30px;
+  font-weight: bold;
+  color: white;
+} */
