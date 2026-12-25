@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
-    <title>portfolio</title>
+    <title>Yusuf Faosiyat | Frontend Developer & Graphic Designer</title>
   </head>
   <body>
     <div class="container">
       <header>
-        <!-- logo -->
-        <div class="logo">
+        <!-- Logo -->
+        <a href="#hero" class="logo">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="24"
@@ -19,22 +19,22 @@
           >
             <path d="M0 0h20v20H0z" fill="none" />
             <path
-              fill="white "
+              fill="white"
               d="M4 5H.78c-.37 0-.74.32-.69.84l1.56 9.99S3.5 8.47 3.86 6.7c.11-.53.61-.7.98-.7H10s-.7-2.08-.77-2.31C9.11 3.25 8.89 3 8.45 3H5.14c-.36 0-.7.23-.8.64C4.25 4.04 4 5 4 5m4.88 0h-4s.42-1 .87-1h2.13c.48 0 1 1 1 1M2.67 16.25c-.31.47-.76.75-1.26.75h15.73c.54 0 .92-.31 1.03-.83c.44-2.19 1.68-8.44 1.68-8.44c.07-.5-.3-.73-.62-.73H16V5.53c0-.16-.26-.53-.66-.53h-3.76c-.52 0-.87.58-.87.58L10 7H5.59c-.32 0-.63.19-.69.5c0 0-1.59 6.7-1.72 7.33c-.07.37-.22.99-.51 1.42M15.38 7H11s.58-1 1.13-1h2.29c.71 0 .96 1 .96 1"
             />
           </svg>
           <h3>Rohy<span>bhe</span></h3>
-        </div>
+        </a>
 
         <nav>
-          <a href="#home">Home</a>
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#about">About Me</a>
-          <a href="#contact">Contact</a>
+          <a href="#hero">Home</a>
+          <a href="#my-project">Projects</a>
+          <a href="#my-skills">Skills</a>
+          <a href="#about-me">About Me</a>
+          <a href="#contact-me">Contact</a>
         </nav>
 
-        <div class="navbar">
+        <div class="navbar" aria-label="Open menu">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="24"
@@ -50,125 +50,204 @@
         </div>
       </header>
 
+      <!-- HERO SECTION -->
       <section id="hero">
         <div class="hero-image">
-          <img src="./public/my pic.jpeg" alt="hero-image" />
+          <img src="./public/my pic.jpeg" alt="Yusuf Faosiyat portrait" />
         </div>
 
         <div class="hero-description">
+          <span class="role-badge">Frontend Developer & Graphic Designer</span>
           <h1>
             Hi there!
-            <span>I'm Yusuf </span>
+            <span>I'm Yusuf</span>
             <span>Faosiyat</span>
           </h1>
           <p>
-            Welcome to My Portfolio. I am a Frontend Developer and a Graphic
-            Designer.
+            Welcome to my portfolio. I design and build fast, accessible, and
+            visually engaging web experiences that turn ideas into reality.
           </p>
+          <div class="hero-btns">
+            <a href="#my-project" class="btn-primary">View My Work</a>
+            <a href="#contact-me" class="btn-secondary">Let's Talk</a>
+          </div>
         </div>
       </section>
 
+      <!-- PROJECTS SECTION -->
       <section id="my-project">
-        <h2>My Projects</h2>
+        <h2>My <span>Projects</span></h2>
         <div class="projects">
           <div class="project">
             <div class="website-image">
-              <img src="./public/auth-system.png" alt="auth-system" />
+              <img src="./public/auth-system.png" alt="Authentication System UI" />
             </div>
             <div class="website-description">
-              <h3>Responsive Website</h3>
-              <p>A fully responsible website created using React</p>
-              <a href="#">view Project</a>
-            </div>
-          </div>
-
-          <div class="project">
-            <div class="website-image">
-              <img src="./public/multi-tab-task.png" alt="">
-            </div>
-            <div class="website-description">
-              <h3>Multi Tab Task</h3>
-              <p>A multi-tab-task that show You what to do next</p>
-              <a href="#">view Project</a>
-            </div>
-          </div>
-
-          <div class="project">
-            <div class="website-image">
-              <img src="/public/pizza-store.png" alt="website image" />
-            </div>
-            <div class="website-description">
-              <h3>Pizza Store</h3>
+              <div class="tech-tags">
+                <span>React</span>
+                <span>CSS3</span>
+                <span>Auth UI</span>
+              </div>
+              <h3>Auth & Responsive Web App</h3>
               <p>
-                This is a pizza menu of a resturant. You can order anyhing.
+                A clean, mobile-first authentication flow and responsive
+                interface built with reusable React components.
               </p>
-              <a href="#">view Project</a>
+              <div class="project-links">
+                <a href="#">Live Demo ↗</a>
+                <a href="#">Source Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="website-image">
+              <img src="./public/multi-tab-task.png" alt="Multi Tab Task Manager" />
+            </div>
+            <div class="website-description">
+              <div class="tech-tags">
+                <span>JavaScript</span>
+                <span>HTML5</span>
+                <span>LocalStorage</span>
+              </div>
+              <h3>Multi-Tab Task Manager</h3>
+              <p>
+                An interactive productivity app that organizes daily priorities
+                across tabs and highlights what to do next.
+              </p>
+              <div class="project-links">
+                <a href="#">Live Demo ↗</a>
+                <a href="#">Source Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="website-image">
+              <img src="./public/pizza-store.png" alt="Pizza Store Ordering App" />
+            </div>
+            <div class="website-description">
+              <div class="tech-tags">
+                <span>React</span>
+                <span>UI Design</span>
+                <span>Cart Logic</span>
+              </div>
+              <h3>Pizza Store Menu</h3>
+              <p>
+                An interactive restaurant menu where customers can browse
+                toppings, customize orders, and calculate totals live.
+              </p>
+              <div class="project-links">
+                <a href="#">Live Demo ↗</a>
+                <a href="#">Source Code</a>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- SKILLS SECTION -->
       <section id="my-skills">
-        <h2>My Skills</h2>
+        <h2>My <span>Skills</span></h2>
         <div class="skils">
           <div class="skill">
             <h4>HTML & CSS</h4>
             <p>
-              Expert in crafting responsive layout using modern HTML5 and CSS3
-              techniques.
+              Crafting semantic, accessible, and responsive layouts using modern
+              HTML5, CSS3, Flexbox, and Grid.
             </p>
           </div>
           <div class="skill">
-            <h4>Javascript</h4>
+            <h4>JavaScript</h4>
             <p>
-              Proficient in javascript for interactive and dynamic website
-              functionality.
+              Building interactive, dynamic website functionality, DOM
+              manipulation, and clean client-side logic.
             </p>
           </div>
           <div class="skill">
             <h4>React</h4>
-            <p>Building full-stack web applications with React.</p>
+            <p>
+              Developing modular, component-driven web applications with state
+              management and smooth user flows.
+            </p>
+          </div>
+          <div class="skill">
+            <h4>Graphic Design</h4>
+            <p>
+              Creating brand visuals, social graphics, and clean UI/UX mockups
+              with strong typography and color balance.
+            </p>
           </div>
         </div>
       </section>
 
+      <!-- ABOUT ME SECTION -->
       <section id="about-me">
         <h2>About <span>Me</span></h2>
 
         <p>
-          I'm a passionate web developer with a focus on creating clean, <br />
-          efficient, and user-friendly. I have a strong background in html, css,
-          <br />
-          javascript, and modern web development frameworks like React. I love
-          <br />
-          taking on challenges and turning ideas into reality through code
-          <br />
+          I'm a passionate frontend web developer and graphic designer focused on
+          creating clean, efficient, and user-friendly digital products. With a
+          strong foundation in HTML, CSS, JavaScript, and React—paired with an
+          eye for visual design—I enjoy solving problems and turning creative
+          concepts into polished code.
         </p>
 
-        <button>Get in Touch</button>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <strong>Frontend Dev</strong>
+            <span>Clean, responsive code</span>
+          </div>
+          <div class="highlight-card">
+            <strong>Visual Design</strong>
+            <span>Brand & UI aesthetics</span>
+          </div>
+          <div class="highlight-card">
+            <strong>Freelance & Roles</strong>
+            <span>Open to opportunities</span>
+          </div>
+        </div>
+
+        <a href="#contact-me" class="btn-primary">Get in Touch</a>
       </section>
 
+      <!-- CONTACT SECTION -->
       <section id="contact-me">
         <h2>Contact <span>Me</span></h2>
+        <p class="section-subtitle">
+          Have a project in mind or want to collaborate? Send a message below.
+        </p>
 
-        <div class="inputs">
-          <input type="text" name="" id="" placeholder="Name" />
-          <input type="email" name="" id="" placeholder="Email" />
-          <input type="text" name="" id="message" placeholder="Message" />
+        <form class="inputs">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea
+            name="message"
+            id="message"
+            rows="4"
+            placeholder="Tell me about your project..."
+            required
+          ></textarea>
 
-          <button>Send Message</button>
-        </div>
+          <button type="submit">Send Message</button>
+        </form>
       </section>
 
+      <!-- FOOTER -->
       <footer>
-        <a href="https://wa.me/2348137668622">📞 +234-813-766-8622</a>
-        <a
-          href="https://mail.google.com/mail/?view=cm&to=faosiyatyusuf16@gmail.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          ✉ faosiyatyusuf16@gmail.com
-        </a>
+        <div class="footer-links">
+          <a href="https://wa.me/2348137668622" target="_blank" rel="noopener noreferrer">
+            📞 +234-813-766-8622
+          </a>
+          <a
+            href="https://mail.google.com/mail/?view=cm&to=faosiyatyusuf16@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ✉ faosiyatyusuf16@gmail.com
+          </a>
+        </div>
+        <p class="copyright">© 2026 Yusuf Faosiyat (Rohybhe). All rights reserved.</p>
       </footer>
     </div>
   </body>

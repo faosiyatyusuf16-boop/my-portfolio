@@ -34,12 +34,13 @@ a {
 
 .container {
   width: 90%;
-  max-width: 1100px;
+  max-width: 1200px;
   margin: auto;
   padding-bottom: 30px;
   position: relative;
 }
 
+/* ================= HEADER ================= */
 header {
   display: flex;
   justify-content: space-between;
@@ -72,13 +73,14 @@ nav {
   align-items: center;
 }
 
+/* ================= SHARED SECTIONS & BUTTONS ================= */
 section {
-  padding: 40px 0;
+  padding: 45px 0;
 }
 
 section h2 {
   color: #fcdca2;
-  font-size: 1.8rem;
+  font-size: 1.9rem;
   margin-bottom: 20px;
 }
 
@@ -86,42 +88,103 @@ section h2 span {
   color: orange;
 }
 
+.section-subtitle {
+  color: rgba(252, 220, 162, 0.8);
+  margin-top: -10px;
+  margin-bottom: 24px;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: orange;
+  color: #15152b;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid orange;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: transparent;
+  color: orange;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid orange;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 165, 0, 0.12);
+}
+
+/* ================= HERO SECTION ================= */
 #hero {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
   margin-bottom: 1rem;
 }
 
 .hero-image {
   overflow: hidden;
   border-radius: 15px;
-  border: 2px solid rgba(255, 165, 0, 0.3);
+  max-width: 300px;
+  border: 2px solid rgba(255, 165, 0, 0.35);
 }
 
 .hero-description {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 14px;
+}
+
+.role-badge {
+  align-self: flex-start;
+  background-color: rgba(255, 165, 0, 0.14);
+  color: orange;
+  border: 1px solid rgba(255, 165, 0, 0.35);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
 .hero-description h1 {
   display: flex;
   flex-direction: column;
   color: orange;
-  font-size: 2.2rem;
-  line-height: 1.2;
+  font-size: 2.3rem;
+  line-height: 1.15;
 }
 
-.hero-description span {
+.hero-description h1 span {
   color: #fcdca2;
 }
 
 .hero-description p {
-  color: orange;
-  font-size: 1.1rem;
+  color: rgba(252, 220, 162, 0.9);
+  font-size: 1.05rem;
 }
 
+.hero-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+/* ================= PROJECTS SECTION ================= */
 #my-project {
   display: flex;
   flex-direction: column;
@@ -130,16 +193,16 @@ section h2 span {
 .projects {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 22px;
 }
 
 .project {
   background-color: #1f1f3d;
-  padding: 15px;
+  padding: 16px;
   border-radius: 12px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
   border: 1px solid rgba(252, 220, 162, 0.1);
 }
 
@@ -151,28 +214,55 @@ section h2 span {
 .website-description {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
+  flex: 1;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tech-tags span {
+  background-color: #15152b;
+  color: orange;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 165, 0, 0.25);
 }
 
 .website-description h3 {
-  font-size: 1.2rem;
+  font-size: 1.25rem;
   color: orange;
 }
 
 .website-description p {
   color: #fcdca2;
   font-size: 0.95rem;
+  flex: 1;
 }
 
-.website-description a {
+.project-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.project-links a {
   color: orange;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  margin-top: 4px;
   text-decoration: underline;
-  align-self: flex-start;
 }
 
+.project-links a:hover {
+  color: #fcdca2;
+}
+
+/* ================= SKILLS SECTION ================= */
 #my-skills {
   display: flex;
   flex-direction: column;
@@ -181,12 +271,12 @@ section h2 span {
 .skils {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 16px;
 }
 
 .skill {
   background-color: #1f1f3d;
-  padding: 20px;
+  padding: 22px;
   border-radius: 12px;
   border-left: 4px solid orange;
   display: flex;
@@ -204,35 +294,52 @@ section h2 span {
   font-size: 0.95rem;
 }
 
+/* ================= ABOUT ME SECTION ================= */
 #about-me {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 20px;
 }
 
 #about-me p {
   color: #fcdca2;
   font-size: 1rem;
-  max-width: 650px;
+  max-width: 700px;
 }
 
-#about-me button {
+.about-highlights {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.highlight-card {
+  background-color: #1f1f3d;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(252, 220, 162, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.highlight-card strong {
+  color: orange;
+  font-size: 1.05rem;
+}
+
+.highlight-card span {
+  color: #fcdca2;
+  font-size: 0.9rem;
+}
+
+#about-me .btn-primary {
   align-self: flex-start;
-  padding: 12px 24px;
-  background-color: orange;
-  color: #15152b;
-  font-weight: 700;
-  font-size: 1rem;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: opacity 0.2s ease;
 }
 
-#about-me button:hover {
-  opacity: 0.9;
-}
-
+/* ================= CONTACT SECTION ================= */
 #contact-me {
   display: flex;
   flex-direction: column;
@@ -243,35 +350,36 @@ section h2 span {
   flex-direction: column;
   gap: 14px;
   width: 100%;
-  max-width: 500px;
+  max-width: 550px;
 }
 
-.inputs input {
+.inputs input,
+.inputs textarea {
   width: 100%;
-  padding: 12px 15px;
+  padding: 13px 15px;
   border-radius: 8px;
   border: 1px solid rgba(252, 220, 162, 0.25);
   background-color: #1f1f3d;
   color: #fcdca2;
+  font-family: inherit;
   font-size: 1rem;
   outline: none;
+  resize: vertical;
 }
 
-.inputs input::placeholder {
+.inputs input::placeholder,
+.inputs textarea::placeholder {
   color: rgba(252, 220, 162, 0.5);
 }
 
-.inputs input:focus {
+.inputs input:focus,
+.inputs textarea:focus {
   border-color: orange;
-}
-
-.inputs #message {
-  padding-bottom: 60px;
 }
 
 .inputs button {
   align-self: flex-start;
-  padding: 12px 24px;
+  padding: 12px 26px;
   background-color: orange;
   color: #15152b;
   font-weight: 700;
@@ -279,20 +387,28 @@ section h2 span {
   border: none;
   border-radius: 8px;
   cursor: pointer;
-  transition: opacity 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .inputs button:hover {
-  opacity: 0.9;
+  opacity: 0.92;
+  transform: translateY(-2px);
 }
 
+/* ================= FOOTER ================= */
 footer {
   margin-top: 30px;
   padding-top: 25px;
   border-top: 1px solid rgba(252, 220, 162, 0.15);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 footer a {
@@ -305,10 +421,15 @@ footer a:hover {
   color: orange;
 }
 
+.copyright {
+  color: rgba(252, 220, 162, 0.55);
+  font-size: 0.85rem;
+}
+
+/* ================= DESKTOP MEDIA QUERY ================= */
 @media (min-width: 768px) {
   .container {
     width: 85%;
-    max-width: 1200px;
   }
 
   header {
@@ -328,7 +449,6 @@ footer a:hover {
     color: #fcdca2;
     font-size: 1rem;
     font-weight: 500;
-    position: relative;
     transition: color 0.3s ease;
   }
 
@@ -343,9 +463,14 @@ footer a:hover {
   section h2 {
     font-size: 2.3rem;
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 35px;
   }
 
+  .section-subtitle {
+    text-align: center;
+  }
+
+  /* Hero */
   #hero {
     flex-direction: row-reverse;
     justify-content: space-between;
@@ -355,21 +480,22 @@ footer a:hover {
   }
 
   .hero-description {
-    max-width: 550px;
+    max-width: 560px;
   }
 
   .hero-description h1 {
     font-size: 3.5rem;
-    line-height: 1.15;
   }
 
   .hero-description p {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
   }
 
   .hero-image {
     width: 320px;
     height: 320px;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
     max-width: none;
     border-radius: 50%;
     border: 3px solid orange;
@@ -381,25 +507,13 @@ footer a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: flex;
   }
 
   .hero-image:hover {
     transform: scale(1.03);
   }
 
-  .hero-image {
-    width: 320px;
-    height: 320px;
-    aspect-ratio: 1 / 1;
-    flex-shrink: 0; 
-    max-width: none;
-    border-radius: 50%;
-    border: 3px solid orange;
-    box-shadow: 0 0 30px rgba(255, 165, 0, 0.25);
-    transition: transform 0.3s ease;
-  }
-
+  /* Projects */
   .projects {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -409,7 +523,8 @@ footer a:hover {
   .project {
     transition:
       transform 0.3s ease,
-      box-shadow 0.3s ease;
+      box-shadow 0.3s ease,
+      border-color 0.3s ease;
   }
 
   .project:hover {
@@ -427,10 +542,11 @@ footer a:hover {
     object-fit: cover;
   }
 
+  /* Skills (2x2 on tablet, 4 columns on wide desktop) */
   .skils {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
   }
 
   .skill {
@@ -445,6 +561,7 @@ footer a:hover {
     transform: translateY(-6px);
   }
 
+  /* About Me */
   #about-me {
     align-items: center;
     text-align: center;
@@ -452,43 +569,42 @@ footer a:hover {
 
   #about-me p {
     font-size: 1.1rem;
-    max-width: 700px;
   }
 
-  #about-me button {
+  .about-highlights {
+    grid-template-columns: repeat(3, 1fr);
+    margin: 10px 0;
+  }
+
+  #about-me .btn-primary {
     align-self: center;
-    transition:
-      transform 0.2s ease,
-      background-color 0.2s ease;
   }
 
-  #about-me button:hover {
-    transform: scale(1.05);
-  }
-
-  /* Contact Section */
+  /* Contact */
   #contact-me {
     align-items: center;
-  }
-
-  .inputs {
-    max-width: 550px;
   }
 
   .inputs button {
     align-self: center;
     width: 180px;
-    transition: transform 0.2s ease;
   }
 
-  .inputs button:hover {
-    transform: scale(1.05);
-  }
-
+  /* Footer */
   footer {
-    flex-direction: row;
-    justify-content: center;
-    gap: 40px;
+    align-items: center;
+    text-align: center;
     padding: 35px 0;
+  }
+
+  .footer-links {
+    flex-direction: row;
+    gap: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skils {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
